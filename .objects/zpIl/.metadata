@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge ACME System 1 - Add Account",
+  "Type": "App",
+  "Id": "zpIlGdHv1Em0Nhbt4nlcDg",
+  "Reference": "d1Eu_Pd-jEqpl3u6uQtshw/zpIlGdHv1Em0Nhbt4nlcDg",
+  "Created": "2026-02-05T12:59:16.0935259Z",
+  "Updated": "2026-02-05T12:59:16.0935259Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

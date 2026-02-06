@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge ACME System 1 - Add Account",
+  "Type": "Screen",
+  "Id": "nBCbaJXrDk2_0zhtIFwNmQ",
+  "Reference": "d1Eu_Pd-jEqpl3u6uQtshw/nBCbaJXrDk2_0zhtIFwNmQ",
+  "ParentRef": "d1Eu_Pd-jEqpl3u6uQtshw/re2_8iPbPUyzX18UAJNKKQ",
+  "Created": "2026-02-05T12:59:16.1689596Z",
+  "Updated": "2026-02-05T12:59:16.1689596Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

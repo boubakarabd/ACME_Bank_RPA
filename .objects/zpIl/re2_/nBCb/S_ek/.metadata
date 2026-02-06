@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Age",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "S_ekWbbbC0We8xdHidYeTA",
+  "Reference": "d1Eu_Pd-jEqpl3u6uQtshw/S_ekWbbbC0We8xdHidYeTA",
+  "ParentRef": "d1Eu_Pd-jEqpl3u6uQtshw/nBCbaJXrDk2_0zhtIFwNmQ",
+  "Created": "2026-02-05T13:12:51.7957326Z",
+  "Updated": "2026-02-05T13:12:51.7957326Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

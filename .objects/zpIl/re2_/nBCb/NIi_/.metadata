@@ -1,0 +1,14 @@
+﻿{
+  "Name": "City, State, Zip",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "NIi_C9f0CUCBruHldlAWQw",
+  "Reference": "d1Eu_Pd-jEqpl3u6uQtshw/NIi_C9f0CUCBruHldlAWQw",
+  "ParentRef": "d1Eu_Pd-jEqpl3u6uQtshw/nBCbaJXrDk2_0zhtIFwNmQ",
+  "Created": "2026-02-05T13:02:27.3417004Z",
+  "Updated": "2026-02-05T13:02:27.3417004Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
